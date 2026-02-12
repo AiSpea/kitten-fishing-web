@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小猫钓鱼网页</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&family=ZCOOL+KuaiLe&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"></div>
+    <main class="game-shell">
+      <header class="game-header">
+        <p class="badge">Cloudflare Pages Mini Game</p>
+        <h1>小猫钓鱼</h1>
+        <p class="subtitle">点击池塘抛竿，60 秒内钓到尽可能多的鱼。</p>
+        <div class="status-row">
+          <p>得分 <strong id="score">0</strong></p>
+          <p>空竿 <strong id="miss">0</strong></p>
+          <p>剩余 <strong id="timer">60</strong>s</p>
+          <button id="start-btn" type="button">开始游戏</button>
+        </div>
+      </header>
+
+      <section class="stage">
+        <div class="cat-deck" aria-hidden="true">
+          <span class="cat">🐱</span>
+          <span class="rod">🎣</span>
+        </div>
+        <div class="pond" id="pond" role="application" aria-label="小猫钓鱼游戏区">
+          <div class="water-glow"></div>
+          <div class="line" id="line"></div>
+          <div class="hook" id="hook">🪝</div>
+        </div>
+        <p class="hint" id="hint">先点击“开始游戏”，再点击池塘抛竿。</p>
+      </section>
+
+      <footer class="footnote">
+        <span>环境：<strong id="deploy-env">检测中...</strong></span>
+        <a href="https://github.com/AiSpea/kitten-fishing-web" target="_blank" rel="noreferrer">GitHub 仓库</a>
+      </footer>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
